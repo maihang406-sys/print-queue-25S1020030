@@ -14,7 +14,7 @@ def gui_lenh_in(ma_sv, so_trang):
 
 
 def xem_hang_doi():
-    pass
+    return sum(lenh["so_trang"] for lenh in hang_doi)
 
 
 def in_tiep():
