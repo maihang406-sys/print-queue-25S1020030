@@ -14,6 +14,8 @@ def gui_lenh_in(ma_sv, so_trang):
 
 
 def xem_hang_doi():
+    for idx, lenh in enumerate(hang_doi, start=1):
+        print(f"{idx}. MSSV: {lenh['ma_sv']} | Số trang: {lenh['so_trang']}")
     return sum(lenh["so_trang"] for lenh in hang_doi)
 
 
